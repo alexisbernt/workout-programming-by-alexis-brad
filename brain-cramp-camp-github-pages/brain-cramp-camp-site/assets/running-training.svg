@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+<title id="title">Running training — build the engine</title><desc id="desc">A runner moving along a track with a training message.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d9f4fa"/><stop offset="1" stop-color="#eff9df"/></linearGradient></defs>
+<rect width="1200" height="750" rx="28" fill="url(#bg)"/><circle cx="960" cy="145" r="85" fill="#9be52d" opacity=".8"/>
+<path d="M0 565 Q300 480 600 570 T1200 545 V750 H0Z" fill="#082b52"/><path d="M0 625 Q300 540 600 630 T1200 605" fill="none" stroke="#bfe8f4" stroke-width="8" stroke-dasharray="22 20"/>
+<g transform="translate(210 160)" stroke="#082b52" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="230" cy="75" r="42" fill="#9be52d"/><path d="M218 126 L165 260 L285 310 M165 260 L70 365 M285 310 L400 400 M210 175 L330 205 L405 150 M190 190 L95 260"/></g>
+<text x="650" y="280" font-family="Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="8" fill="#4e8617">RUNNING TRAINING</text><text x="650" y="365" font-family="Arial,sans-serif" font-size="76" font-weight="900" fill="#082b52">BUILD THE</text><text x="650" y="455" font-family="Arial,sans-serif" font-size="76" font-weight="900" fill="#55a9c4">ENGINE.</text><text x="650" y="510" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#35556b">Find your rhythm. Finish strong.</text>
+</svg>

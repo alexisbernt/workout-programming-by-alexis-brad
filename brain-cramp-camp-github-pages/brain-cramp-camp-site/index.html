@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Brain Cramp Camp — mental training and coaching for tennis, running, golf, basketball, and HYROX athletes.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'">
+  <title>Brain Cramp Camp | Train Your Mind. Elevate Your Game.</title>
+  <link rel="icon" href="assets/brain-cramp-camp-badge.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#about" aria-label="Brain Cramp Camp home" data-tab-link="about">
+      <img src="assets/brain-cramp-camp-badge.webp" alt="" class="brand-mark">
+      <span>Brain Cramp <em>Camp</em></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation" role="tablist">
+      <button class="nav-tab is-active" id="tab-about" role="tab" aria-selected="true" aria-controls="panel-about" tabindex="0" data-tab="about">About</button>
+      <button class="nav-tab" id="tab-tennis" role="tab" aria-selected="false" aria-controls="panel-tennis" tabindex="-1" data-tab="tennis">Tennis Training</button>
+      <button class="nav-tab" id="tab-running" role="tab" aria-selected="false" aria-controls="panel-running" tabindex="-1" data-tab="running">Running Training</button>
+      <button class="nav-tab" id="tab-hyrox" role="tab" aria-selected="false" aria-controls="panel-hyrox" tabindex="-1" data-tab="hyrox">HYROX Training</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Tennis · Running · Mindset · Performance</p>
+        <h1 id="hero-title">Train your mind.<br><span>Elevate your game.</span></h1>
+        <p class="hero-lede">Practical mental training, coaching, and performance ideas for athletes who want to compete with purpose.</p>
+        <button class="primary-button" type="button" data-tab="about">Meet Brain Cramp Camp <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-ball">BCC</div>
+        <span class="art-label label-top">FOCUS</span><span class="art-label label-bottom">COMPETE</span>
+      </div>
+    </section>
+
+    <div class="content-shell">
+      <section class="tab-panel is-active" id="panel-about" role="tabpanel" aria-labelledby="tab-about">
+        <div class="section-heading">
+          <p class="eyebrow">The people behind the camp</p>
+          <h2>Meet Alexis &amp; Brad Bernthal</h2>
+          <p>Two generations, one shared love of sport, and a belief that the mental side of performance can be trained.</p>
+        </div>
+        <div class="about-grid">
+          <figure class="bio-photo">
+            <img src="assets/brain-cramp-camp-badge.webp" alt="Alexis and Brad Bernthal at a tennis court, featured in the Brain Cramp Camp badge">
+            <figcaption>Alexis &amp; Brad Bernthal · Brain Cramp Camp</figcaption>
+          </figure>
+          <div class="about-copy">
+            <h3>Building better athletes from the inside out.</h3>
+            <p>Brain Cramp Camp is a father-daughter project from Alexis and Brad Bernthal. Together, they bring their experiences in tennis, coaching, learning, and sport psychology to help athletes build skills that hold up when the pressure is on.</p>
+            <p>They coach and create mental-training resources for athletes across <strong>tennis, running, golf, and basketball</strong>—connecting performance principles to the real situations athletes face in training and competition.</p>
+            <p>Alexis is also training for a <strong>HYROX competition</strong>, putting the ideas into practice while building strength, endurance, and race-day confidence.</p>
+            <p>The goal is to make useful training plans and resources available to athletes who are serious about improving—not just physically, but mentally, too.</p>
+            <div class="pill-row"><span>Mindset</span><span>Process</span><span>Resilience</span><span>Performance</span></div>
+          </div>
+        </div>
+        <div class="mission-strip">
+          <span class="mission-icon" aria-hidden="true">✳</span>
+          <div><p class="eyebrow">What we're building</p><h3>Training plans for athletes who want to keep getting better.</h3><p>Explore the training tabs for sport-specific ideas, sessions, and resources. New plans and graphics can be added as the library grows.</p></div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="panel-tennis" role="tabpanel" aria-labelledby="tab-tennis" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Tennis training</p>
+          <h2>Build your best process.</h2>
+          <p>Train the skills between the points as intentionally as the shots you hit.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-copy">
+            <h3>Make every week count.</h3>
+            <p>Use the weekly tennis graphic as your training roadmap. Add your tennis-week image below to share the sessions, focus areas, and habits you want athletes to follow.</p>
+            <ul class="check-list"><li>Technical and tactical development</li><li>Between-point routines and focus</li><li>Pressure practice and competitive mindset</li><li>Recovery, reflection, and consistency</li></ul>
+          </div>
+          <figure class="training-graphic image-slot" data-image-slot>
+            <img src="assets/tennis-week.png" alt="Tennis weekly training plan graphic" data-optional-image hidden>
+            <div class="image-placeholder">
+              <span class="placeholder-icon">🎾</span><strong>Tennis Week Graphic</strong>
+              <p>Add your graphic at <code>assets/tennis-week.png</code>.</p>
+              <small>PNG, JPG, or WebP works. Update the image filename in index.html if needed.</small>
+            </div>
+            <figcaption>Weekly tennis training plan</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="panel-running" role="tabpanel" aria-labelledby="tab-running" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Running training</p>
+          <h2>Run with purpose.</h2>
+          <p>Build a strong engine, stay present through the hard parts, and learn to execute your process.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-copy">
+            <h3>Train the runner and the mindset.</h3>
+            <p>Running performance is built through consistent preparation and smart execution. Use this overview as a starting point, then add your own running-week graphic when it's ready.</p>
+            <ul class="check-list"><li>Endurance and aerobic development</li><li>Quality sessions and purposeful pacing</li><li>Strength, mobility, and recovery</li><li>Race-day focus and mental strategies</li></ul>
+          </div>
+          <figure class="training-graphic">
+            <img src="assets/running-training.svg" alt="Running training graphic: build the engine, find your rhythm, finish strong">
+            <figcaption>Running training · Build the engine</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="panel-hyrox" role="tabpanel" aria-labelledby="tab-hyrox" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">HYROX training</p>
+          <h2>Strong under pressure.</h2>
+          <p>Prepare to move well, manage effort, and keep your head in the race.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-copy">
+            <h3>Strength meets endurance.</h3>
+            <p>HYROX asks athletes to combine running with demanding functional stations. Follow along as Alexis prepares for competition and Brain Cramp Camp develops training ideas around physical readiness and mental execution.</p>
+            <ul class="check-list"><li>Running consistency and pacing</li><li>Functional strength and station practice</li><li>Transitions and effort management</li><li>Confidence, composure, and race-day routines</li></ul>
+          </div>
+          <figure class="training-graphic">
+            <img src="assets/hyrox-training.svg" alt="HYROX training graphic: strength, endurance, and mental grit">
+            <figcaption>HYROX training · Strength + endurance</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#about" data-tab-link="about">Brain Cramp <em>Camp</em></a>
+    <p>Train your mind. Elevate your game.</p>
+    <p class="copyright">© <span id="year">2026</span> Brain Cramp Camp</p>
+  </footer>
+</body>
+</html>
