@@ -1,2 +1,2 @@
-# workout-programming-by-alexis-brad
-Workout / Training Weeks Programming by us.
+# Workout Programming and Weekly Training Templates by Brain Cramp Camp 
+## Programming / Training Templates for Tennis, Running, and Hyrox Athletes 
