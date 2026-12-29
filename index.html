@@ -1,58 +1,138 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="description" content="Brain Cramp Camp: tennis, running, and HYROX training programs and mental performance resources.">
+  <title>Brain Cramp Camp | Athlete Training & Performance</title>
+
+  <meta name="description" content="Brain Cramp Camp, founded by Alexis and Brad Bernthal, provides tennis, running, HYROX, and mental performance training resources for athletes.">
+
+  <meta name="theme-color" content="#082b52">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
 
-  <title>Brain Cramp Camp | Athlete Training</title>
-
-  <link rel="icon" href="assets/brain-cramp-camp-badge.webp">
+  <!-- Website styling and JavaScript -->
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+
+  <!-- Website icon -->
+  <link rel="icon" href="assets/brain-cramp-camp-badge.webp">
+
 </head>
 
 <body>
 
+<!-- =====================================
+     HEADER AND NAVIGATION
+===================================== -->
+
 <header class="site-header">
+
   <a class="brand" href="#about" data-tab-link="about">
-    <img src="assets/brain-cramp-camp-badge.webp"
-         alt="Brain Cramp Camp logo" class="brand-mark">
+
+    <img
+      src="assets/brain-cramp-camp-badge.webp"
+      alt="Brain Cramp Camp logo"
+      class="brand-mark"
+    >
+
     <span>Brain Cramp <em>Camp</em></span>
+
   </a>
 
-  <nav class="main-nav" role="tablist" aria-label="Training navigation">
-    <button class="nav-tab is-active" role="tab"
-      aria-selected="true" aria-controls="panel-about"
-      id="tab-about" data-tab="about">About</button>
 
-    <button class="nav-tab" role="tab"
-      aria-selected="false" aria-controls="panel-tennis"
-      id="tab-tennis" data-tab="tennis">Tennis Training</button>
+  <!-- Main Navigation -->
 
-    <button class="nav-tab" role="tab"
-      aria-selected="false" aria-controls="panel-running"
-      id="tab-running" data-tab="running">Running Training</button>
+  <nav class="main-nav"
+       role="tablist"
+       aria-label="Main website navigation">
 
-    <button class="nav-tab" role="tab"
-      aria-selected="false" aria-controls="panel-hyrox"
-      id="tab-hyrox" data-tab="hyrox">HYROX Training</button>
+    <button
+      class="nav-tab is-active"
+      type="button"
+      role="tab"
+      aria-selected="true"
+      aria-controls="panel-about"
+      id="tab-about"
+      data-tab="about">
+      About
+    </button>
+
+    <button
+      class="nav-tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-tennis"
+      id="tab-tennis"
+      data-tab="tennis">
+      Tennis Training
+    </button>
+
+    <button
+      class="nav-tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-running"
+      id="tab-running"
+      data-tab="running">
+      Running Training
+    </button>
+
+    <button
+      class="nav-tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-hyrox"
+      id="tab-hyrox"
+      data-tab="hyrox">
+      HYROX Training
+    </button>
+
+    <button
+      class="nav-tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-contact"
+      id="tab-contact"
+      data-tab="contact">
+      Contact
+    </button>
+
   </nav>
+
 </header>
+
+
+<!-- =====================================
+     MAIN CONTENT
+===================================== -->
 
 <main>
 
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">Tennis · Running · Mindset · Performance</p>
 
-    <h1>Train Your Mind.<br>
+<!-- =====================================
+     HERO SECTION
+===================================== -->
+
+<section class="hero">
+
+  <div class="hero-copy">
+
+    <p class="eyebrow">
+      Tennis · Running · Mindset · Performance
+    </p>
+
+    <h1>
+      Train Your Mind.<br>
       <span>Elevate Your Game.</span>
     </h1>
 
@@ -61,44 +141,144 @@
       for athletes who want to compete with purpose.
     </p>
 
-    <button class="primary-button" data-tab="about">
+    <button
+      class="primary-button"
+      type="button"
+      data-tab="about">
       Meet Brain Cramp Camp ↗
     </button>
+
   </div>
 
-  <div class="hero-art" aria-hidden="true">
+
+  <!-- BCC SPORTS ICON DISPLAY -->
+
+  <div class="hero-art"
+       aria-label="Brain Cramp Camp sports and athletic performance">
+
     <div class="orbit orbit-one"></div>
     <div class="orbit orbit-two"></div>
-    <div class="hero-ball">BCC</div>
-    <span class="art-label label-top">FOCUS</span>
-    <span class="art-label label-bottom">COMPETE</span>
+
+    <!-- Central BCC emblem -->
+
+    <div class="hero-ball">
+      BCC
+    </div>
+
+
+    <!-- Surrounding sports icons -->
+
+    <span class="sport-icon sport-tennis"
+          title="Tennis"
+          aria-label="Tennis">🎾</span>
+
+    <span class="sport-icon sport-football"
+          title="Football"
+          aria-label="Football">🏈</span>
+
+    <span class="sport-icon sport-basketball"
+          title="Basketball"
+          aria-label="Basketball">🏀</span>
+
+    <span class="sport-icon sport-weightlifting"
+          title="Weightlifting"
+          aria-label="Weightlifting">🏋️</span>
+
+    <span class="sport-icon sport-running"
+          title="Running"
+          aria-label="Running">🏃</span>
+
+    <span class="sport-icon sport-golf"
+          title="Golf"
+          aria-label="Golf">⛳</span>
+
+    <span class="sport-icon sport-baseball"
+          title="Baseball"
+          aria-label="Baseball">⚾</span>
+
+
+    <!-- Decorative labels -->
+
+    <span class="art-label label-top">
+      FOCUS
+    </span>
+
+    <span class="art-label label-bottom">
+      COMPETE
+    </span>
+
   </div>
+
 </section>
+
+
+<!-- =====================================
+     TAB CONTENT CONTAINER
+===================================== -->
 
 <div class="content-shell">
 
-<!-- ABOUT TAB -->
-<section class="tab-panel is-active"
-  id="panel-about" role="tabpanel"
-  aria-labelledby="tab-about">
+
+<!-- =====================================
+     ABOUT TAB
+===================================== -->
+
+<section
+  class="tab-panel is-active"
+  id="panel-about"
+  role="tabpanel"
+  aria-labelledby="tab-about"
+  tabindex="0">
 
   <div class="section-heading">
-    <p class="eyebrow">The people behind the camp</p>
-    <h2>Meet Alexis & Brad Bernthal</h2>
-    <p>Two generations, one shared love of sport, and a belief
-      that the mental side of performance can be trained.</p>
+
+    <p class="eyebrow">
+      The people behind the camp
+    </p>
+
+    <h2>
+      Meet Alexis & Brad Bernthal
+    </h2>
+
+    <p>
+      Two generations, one shared love of sport, and a belief
+      that the mental side of performance can be trained.
+    </p>
+
   </div>
+
 
   <div class="about-grid">
 
+
+    <!-- BIO IMAGE -->
+
     <figure class="bio-photo">
-      <img src="assets/brain-cramp-camp-badge.webp"
-           alt="Alexis and Brad Bernthal at a tennis court">
-      <figcaption>Alexis & Brad Bernthal</figcaption>
+
+      <!-- Replace with your preferred Alexis and Brad photo.
+           Upload the photo into the assets folder and use:
+           assets/alexis-brad-bio.png -->
+
+      <img
+        src="assets/alexis-brad-bio.png"
+        alt="Alexis and Brad Bernthal"
+        loading="lazy"
+      >
+
+      <figcaption>
+        Alexis & Brad Bernthal
+      </figcaption>
+
     </figure>
 
+
+    <!-- BIO CONTENT -->
+
     <div class="about-copy">
-      <h3>Building better athletes from the inside out.</h3>
+
+      <h3>
+        Building better athletes from the inside out.
+      </h3>
 
       <p>
         Brain Cramp Camp is a father-daughter project from
@@ -115,9 +295,10 @@
       </p>
 
       <p>
-        Alexis is currently training for a <strong>HYROX competition</strong>,
-        putting training principles into practice while building
-        strength, endurance, and race-day confidence.
+        Alexis is currently training for a
+        <strong>HYROX competition</strong>, putting training
+        principles into practice while building strength,
+        endurance, and race-day confidence.
       </p>
 
       <p>
@@ -126,46 +307,92 @@
         for athletes who want to continuously improve.
       </p>
 
+
+      <!-- Brand keywords -->
+
       <div class="pill-row">
+
         <span>Mindset</span>
         <span>Process</span>
         <span>Resilience</span>
         <span>Performance</span>
+
       </div>
+
     </div>
+
   </div>
 
+
+  <!-- MISSION STATEMENT -->
+
   <div class="mission-strip">
+
     <span class="mission-icon">✳</span>
+
     <div>
-      <p class="eyebrow">What we're building</p>
-      <h3>Training plans for athletes who want to keep getting better.</h3>
+
+      <p class="eyebrow">
+        What we're building
+      </p>
+
+      <h3>
+        Training plans for athletes who want to keep getting better.
+      </h3>
+
       <p>
         Explore our weekly training templates and performance
         resources across multiple sports.
       </p>
+
     </div>
+
   </div>
 
 </section>
 
 
-<!-- TENNIS TAB -->
-<section class="tab-panel"
-  id="panel-tennis" role="tabpanel"
-  aria-labelledby="tab-tennis" hidden>
+
+<!-- =====================================
+     TENNIS TRAINING TAB
+===================================== -->
+
+<section
+  class="tab-panel"
+  id="panel-tennis"
+  role="tabpanel"
+  aria-labelledby="tab-tennis"
+  tabindex="0"
+  hidden>
 
   <div class="section-heading">
-    <p class="eyebrow">Tennis Training</p>
-    <h2>Build Your Best Process.</h2>
-    <p>Train the skills between the points as intentionally
-      as the shots you hit.</p>
+
+    <p class="eyebrow">
+      Tennis Training
+    </p>
+
+    <h2>
+      Build Your Best Process.
+    </h2>
+
+    <p>
+      Train the skills between the points as intentionally
+      as the shots you hit.
+    </p>
+
   </div>
+
 
   <div class="feature-grid">
 
+
+    <!-- TENNIS DESCRIPTION -->
+
     <div class="feature-copy">
-      <h3>Your weekly tennis training plan.</h3>
+
+      <h3>
+        Your weekly tennis training plan.
+      </h3>
 
       <p>
         Use our weekly programming template to structure
@@ -174,39 +401,90 @@
       </p>
 
       <ul class="check-list">
+
         <li>Technical and tactical development</li>
+
         <li>Between-point routines and focus</li>
+
         <li>Pressure practice and competitive mindset</li>
+
         <li>Recovery, reflection, and consistency</li>
+
       </ul>
+
     </div>
 
+
+    <!-- CLICKABLE TENNIS GRAPHIC -->
+
     <figure class="training-graphic">
-      <img src="assets/TennisWeek@1x.png"
-           alt="Brain Cramp Camp weekly tennis training template">
-      <figcaption>Tennis Weekly Training Template</figcaption>
+
+      <button
+        class="image-open-button"
+        type="button"
+        data-fullscreen-image
+        aria-label="View tennis training template full screen">
+
+        <img
+          src="assets/TennisWeek@1x.png"
+          alt="Brain Cramp Camp weekly tennis training template"
+          loading="lazy"
+        >
+
+      </button>
+
+      <figcaption>
+        Tennis Weekly Training Template · Click to enlarge
+      </figcaption>
+
     </figure>
 
   </div>
+
 </section>
 
 
-<!-- RUNNING TAB -->
-<section class="tab-panel"
-  id="panel-running" role="tabpanel"
-  aria-labelledby="tab-running" hidden>
+
+<!-- =====================================
+     RUNNING TRAINING TAB
+===================================== -->
+
+<section
+  class="tab-panel"
+  id="panel-running"
+  role="tabpanel"
+  aria-labelledby="tab-running"
+  tabindex="0"
+  hidden>
 
   <div class="section-heading">
-    <p class="eyebrow">Running Training</p>
-    <h2>Run With Purpose.</h2>
-    <p>Build a strong engine, stay present through the hard
-      parts, and execute your process.</p>
+
+    <p class="eyebrow">
+      Running Training
+    </p>
+
+    <h2>
+      Run With Purpose.
+    </h2>
+
+    <p>
+      Build a strong engine, stay present through the hard
+      parts, and execute your process.
+    </p>
+
   </div>
+
 
   <div class="feature-grid">
 
+
+    <!-- RUNNING DESCRIPTION -->
+
     <div class="feature-copy">
-      <h3>Your weekly running training plan.</h3>
+
+      <h3>
+        Your weekly running training plan.
+      </h3>
 
       <p>
         Build consistency and improve performance through
@@ -215,39 +493,90 @@
       </p>
 
       <ul class="check-list">
+
         <li>Endurance and aerobic development</li>
+
         <li>Quality sessions and purposeful pacing</li>
+
         <li>Strength, mobility, and recovery</li>
+
         <li>Race-day focus and mental strategies</li>
+
       </ul>
+
     </div>
 
+
+    <!-- CLICKABLE RUNNING GRAPHIC -->
+
     <figure class="training-graphic">
-      <img src="assets/RunningWeek@1x.png"
-           alt="Brain Cramp Camp weekly running training template">
-      <figcaption>Running Weekly Training Template</figcaption>
+
+      <button
+        class="image-open-button"
+        type="button"
+        data-fullscreen-image
+        aria-label="View running training template full screen">
+
+        <img
+          src="assets/RunningWeek@1x.png"
+          alt="Brain Cramp Camp weekly running training template"
+          loading="lazy"
+        >
+
+      </button>
+
+      <figcaption>
+        Running Weekly Training Template · Click to enlarge
+      </figcaption>
+
     </figure>
 
   </div>
+
 </section>
 
 
-<!-- HYROX TAB -->
-<section class="tab-panel"
-  id="panel-hyrox" role="tabpanel"
-  aria-labelledby="tab-hyrox" hidden>
+
+<!-- =====================================
+     HYROX TRAINING TAB
+===================================== -->
+
+<section
+  class="tab-panel"
+  id="panel-hyrox"
+  role="tabpanel"
+  aria-labelledby="tab-hyrox"
+  tabindex="0"
+  hidden>
 
   <div class="section-heading">
-    <p class="eyebrow">HYROX Training</p>
-    <h2>Strong Under Pressure.</h2>
-    <p>Prepare to move well, manage effort, and keep your
-      head in the race.</p>
+
+    <p class="eyebrow">
+      HYROX Training
+    </p>
+
+    <h2>
+      Strong Under Pressure.
+    </h2>
+
+    <p>
+      Prepare to move well, manage effort, and keep your
+      head in the race.
+    </p>
+
   </div>
+
 
   <div class="feature-grid">
 
+
+    <!-- HYROX DESCRIPTION -->
+
     <div class="feature-copy">
-      <h3>Your weekly HYROX training plan.</h3>
+
+      <h3>
+        Your weekly HYROX training plan.
+      </h3>
 
       <p>
         HYROX combines running and functional fitness.
@@ -257,35 +586,203 @@
       </p>
 
       <ul class="check-list">
+
         <li>Running consistency and pacing</li>
+
         <li>Functional strength and station practice</li>
+
         <li>Transitions and effort management</li>
+
         <li>Confidence and race-day routines</li>
+
       </ul>
+
     </div>
 
+
+    <!-- CLICKABLE HYROX GRAPHIC -->
+
     <figure class="training-graphic">
-      <img src="assets/HyroxWeek@1x.png"
-           alt="Brain Cramp Camp weekly HYROX training template">
-      <figcaption>HYROX Weekly Training Template</figcaption>
+
+      <button
+        class="image-open-button"
+        type="button"
+        data-fullscreen-image
+        aria-label="View HYROX training template full screen">
+
+        <img
+          src="assets/HyroxWeek@1x.png"
+          alt="Brain Cramp Camp weekly HYROX training template"
+          loading="lazy"
+        >
+
+      </button>
+
+      <figcaption>
+        HYROX Weekly Training Template · Click to enlarge
+      </figcaption>
+
     </figure>
 
   </div>
+
 </section>
 
+
+
+<!-- =====================================
+     CONTACT TAB
+===================================== -->
+
+<section
+  class="tab-panel"
+  id="panel-contact"
+  role="tabpanel"
+  aria-labelledby="tab-contact"
+  tabindex="0"
+  hidden>
+
+  <div class="section-heading">
+
+    <p class="eyebrow">
+      Get in touch
+    </p>
+
+    <h2>
+      Let's Connect.
+    </h2>
+
+    <p>
+      Have an idea, opportunity, or interest in working together?
+      We'd love to hear from you.
+    </p>
+
+  </div>
+
+
+  <!-- CONTACT CARD -->
+
+  <div class="contact-card">
+
+    <div class="contact-icon">
+      ✉
+    </div>
+
+    <h3>
+      Contact Alexis & Brad
+    </h3>
+
+    <p>
+      Contact us if you would like to discuss:
+    </p>
+
+
+    <ul class="check-list contact-list">
+
+      <li>
+        Content promotion opportunities
+      </li>
+
+      <li>
+        Sponsorship and brand partnerships
+      </li>
+
+      <li>
+        Recommendations, feedback, and collaboration ideas
+      </li>
+
+      <li>
+        Personal training plans and individualized coaching
+      </li>
+
+    </ul>
+
+
+    <p class="contact-message">
+      Interested in personal-training plans or coaching?
+      Reach out via email and we'd be happy to discuss
+      how we can help.
+    </p>
+
+
+    <!-- EMAIL CONTACT BUTTON -->
+
+    <a
+      class="email-button"
+      href="mailto:alexisbernthal4@gmail.com">
+
+      <span aria-hidden="true">✉</span>
+
+      alexisbernthal4@gmail.com
+
+    </a>
+
+  </div>
+
+</section>
+
+
 </div>
+
 </main>
 
-<footer class="site-footer">
-  <a class="footer-brand" href="#about"
-     data-tab-link="about">Brain Cramp <em>Camp</em></a>
 
-  <p>Train your mind. Elevate your game.</p>
+
+<!-- =====================================
+     FULL-SCREEN TRAINING IMAGE VIEWER
+===================================== -->
+
+<dialog
+  class="image-modal"
+  id="imageModal"
+  aria-label="Full-screen training template viewer">
+
+  <button
+    class="modal-close"
+    id="closeImageModal"
+    type="button"
+    aria-label="Close image viewer">
+
+    &times;
+
+  </button>
+
+
+  <img
+    id="modalImage"
+    src=""
+    alt="Full-screen training template"
+  >
+
+</dialog>
+
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer class="site-footer">
+
+  <a
+    class="footer-brand"
+    href="#about"
+    data-tab-link="about">
+
+    Brain Cramp <em>Camp</em>
+
+  </a>
+
+  <p>
+    Train your mind. Elevate your game.
+  </p>
 
   <p class="copyright">
     © <span id="year">2026</span> Brain Cramp Camp
   </p>
+
 </footer>
+
 
 </body>
 </html>
