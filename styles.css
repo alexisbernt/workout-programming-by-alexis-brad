@@ -353,3 +353,43 @@ code{background:#e5f1f5;padding:2px 5px;border-radius:4px;font-size:.88em}
   }
 }
 
+
+/* Navigation clickability and layering */
+
+.site-header {
+  position: relative;
+  z-index: 100;
+}
+
+.main-nav {
+  position: relative;
+  z-index: 101;
+  pointer-events: auto;
+}
+
+.nav-tab {
+  position: relative;
+  z-index: 102;
+  pointer-events: auto;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-tab:focus-visible {
+  outline: 3px solid #75b92b;
+  outline-offset: 4px;
+}
+
+/* Keep the hero artwork behind the navigation */
+
+.hero {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-art {
+  pointer-events: none;
+}
