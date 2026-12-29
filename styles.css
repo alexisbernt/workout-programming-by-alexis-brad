@@ -64,3 +64,292 @@ code{background:#e5f1f5;padding:2px 5px;border-radius:4px;font-size:.88em}
 @media(max-width:850px){.site-header{align-items:flex-start;flex-direction:column;gap:10px}.main-nav{justify-content:flex-start;width:100%}.nav-tab{padding:9px 12px}.hero{grid-template-columns:1fr;padding-top:55px;padding-bottom:40px}.hero-art{height:220px}.about-grid,.feature-grid{grid-template-columns:1fr;gap:28px}.bio-photo{max-width:520px;margin:auto}.feature-copy{order:0}.training-graphic{order:1}}
 @media(max-width:520px){.site-header{padding:12px 16px}.brand-mark{width:40px;height:40px}.main-nav{gap:3px}.nav-tab{font-size:.76rem;padding:8px 10px}.hero{padding:48px 22px 30px}.hero h1{font-size:3rem}.hero-art{height:190px}.hero-ball{width:130px;height:130px;font-size:1.5rem}.orbit-one{width:230px;height:160px}.orbit-two{width:170px;height:230px}.content-shell{padding:50px 18px 62px}.mission-strip{padding:22px 18px;gap:12px}.site-footer{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* ========================================
+   SPORTS ICONS AROUND BCC EMBLEM
+======================================== */
+
+.hero-art {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-ball {
+  position: relative;
+  z-index: 2;
+}
+
+.sport-icon {
+  position: absolute;
+  z-index: 3;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  background: white;
+  border: 2px solid #bfe8f4;
+  border-radius: 50%;
+  box-shadow: 0 7px 18px rgba(8, 43, 82, .15);
+  transition: transform .25s ease;
+  cursor: default;
+}
+
+.sport-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Positions around the central BCC emblem */
+
+.sport-tennis {
+  top: 2%;
+  left: 17%;
+}
+
+.sport-football {
+  top: 8%;
+  right: 12%;
+}
+
+.sport-basketball {
+  top: 43%;
+  right: 0;
+}
+
+.sport-weightlifting {
+  bottom: 3%;
+  right: 16%;
+}
+
+.sport-running {
+  bottom: 0;
+  left: 22%;
+}
+
+.sport-golf {
+  top: 43%;
+  left: 0;
+}
+
+.sport-baseball {
+  top: 9%;
+  left: 48%;
+}
+
+
+/* ========================================
+   CLICKABLE TRAINING TEMPLATES
+======================================== */
+
+.image-open-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: zoom-in;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.image-open-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: #f2f9fb;
+  transition: transform .3s ease, filter .3s ease;
+}
+
+.image-open-button:hover img {
+  transform: scale(1.025);
+  filter: brightness(.96);
+}
+
+.image-open-button:focus-visible {
+  outline: 3px solid #6cae1b;
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   FULL-SCREEN IMAGE VIEWER
+======================================== */
+
+.image-modal {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  inset: 0;
+  margin: 0;
+  padding: 65px 30px 30px;
+  border: none;
+  background: rgba(3, 17, 34, .96);
+  z-index: 1000;
+  overflow: auto;
+}
+
+.image-modal[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-modal::backdrop {
+  background: rgba(3, 17, 34, .96);
+}
+
+.image-modal img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 15px 60px rgba(0, 0, 0, .35);
+}
+
+.modal-close {
+  position: fixed;
+  top: 18px;
+  right: 25px;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 50%;
+  background: white;
+  color: #082b52;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 1002;
+}
+
+.modal-close:hover {
+  background: #9be52d;
+}
+
+
+/* ========================================
+   CONTACT PAGE
+======================================== */
+
+.contact-card {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 45px;
+  text-align: center;
+  background: white;
+  border: 1px solid #dcecf1;
+  border-radius: 22px;
+  box-shadow: 0 18px 55px rgba(8,43,82,.10);
+}
+
+.contact-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  background: #e6f7fb;
+  color: #082b52;
+  border-radius: 50%;
+  font-size: 2rem;
+}
+
+.contact-card h3 {
+  color: #082b52;
+  font-size: 1.8rem;
+  letter-spacing: -.04em;
+  margin: 0 0 12px;
+}
+
+.contact-card > p {
+  color: #526b7e;
+}
+
+.contact-list {
+  max-width: 470px;
+  margin: 25px auto;
+  text-align: left;
+}
+
+.contact-message {
+  max-width: 500px;
+  margin: 25px auto !important;
+}
+
+.email-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 24px;
+  background: #082b52;
+  color: white;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.email-button:hover {
+  background: #4e8617;
+  transform: translateY(-2px);
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 520px) {
+
+  .hero-art {
+    height: 240px;
+  }
+
+  .sport-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 1.5rem;
+  }
+
+  .sport-tennis {
+    left: 12%;
+  }
+
+  .sport-football {
+    right: 8%;
+  }
+
+  .sport-basketball {
+    right: 0;
+  }
+
+  .sport-golf {
+    left: 0;
+  }
+
+  .sport-baseball {
+    left: 46%;
+  }
+
+  .image-modal {
+    padding: 65px 10px 15px;
+  }
+
+  .contact-card {
+    padding: 30px 18px;
+  }
+
+  .email-button {
+    font-size: .85rem;
+    padding: 13px 17px;
+  }
+}
+
