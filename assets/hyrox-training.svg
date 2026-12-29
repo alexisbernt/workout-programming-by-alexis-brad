@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+<title id="title">HYROX training — strength and endurance</title><desc id="desc">Bold athletic training graphic with a barbell and performance message.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dff5fb"/><stop offset="1" stop-color="#eaf8d8"/></linearGradient></defs>
+<rect width="1200" height="750" rx="28" fill="url(#bg)"/><circle cx="950" cy="150" r="90" fill="#9be52d"/>
+<g transform="translate(120 210)" fill="none" stroke="#082b52" stroke-width="25" stroke-linecap="round"><path d="M30 180 H470"/><path d="M85 90 V270 M135 65 V295 M365 65 V295 M415 90 V270"/></g>
+<path d="M0 570 L1200 480 V750 H0Z" fill="#082b52"/><text x="620" y="250" font-family="Arial,sans-serif" font-size="52" font-weight="900" letter-spacing="10" fill="#4e8617">HYROX TRAINING</text><text x="620" y="355" font-family="Arial,sans-serif" font-size="83" font-weight="900" fill="#082b52">STRENGTH</text><text x="620" y="455" font-family="Arial,sans-serif" font-size="83" font-weight="900" fill="#55a9c4">+ ENDURANCE</text><text x="620" y="530" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#35556b">Stay composed. Keep moving.</text>
+</svg>
