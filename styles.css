@@ -393,3 +393,63 @@ code{background:#e5f1f5;padding:2px 5px;border-radius:4px;font-size:.88em}
 .hero-art {
   pointer-events: none;
 }
+
+
+/* Coaching process */
+.coaching-process {
+  margin: 2rem 0 2.5rem;
+  padding: 2rem;
+  border-radius: 18px;
+  background: #f1f7fb;
+}
+
+.coaching-process > h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.coaching-process > p {
+  max-width: 750px;
+  line-height: 1.7;
+}
+
+.coaching-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.coaching-step {
+  padding: 1.25rem;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.step-number {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: #75a94a;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.coaching-step h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.coaching-step p {
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 700px) {
+  .coaching-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .coaching-process {
+    padding: 1.25rem;
+  }
+}
